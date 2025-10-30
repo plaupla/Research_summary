@@ -1,0 +1,5 @@
+{
+  "name": "Research Synthesizer",
+  "description": "An application to summarize interview data and generate actionable recommendations for future studies using the Gemini API.",
+  "requestFramePermissions": []
+}
